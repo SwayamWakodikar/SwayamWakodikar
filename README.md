@@ -87,12 +87,6 @@ with a strong interest in system design and distributed systems at scale.
  <img src= "https://nirzak-streak-stats.vercel.app/?user=SwayamWakodikar&theme=tokyonight&hide_border=false" >
 </div>
 <br/>
-<!-- <div align = "center">
- <img src= "https://github-readme-stats.vercel.app/api/top-langs/?username=SwayamWakodikar&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact" >
-</div> -->
-<!-- <div align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SwayamWakodikar&theme=radical" alt="Swayam's Acheivement" />
-</div> -->
 <div align="center">
     <img src="https://awesome-github-stats.azurewebsites.net/user-stats/SwayamWakodikar?cardType=level&theme=radical&preferLogin=false" alt="My Awesome Stats" />
 </div>
